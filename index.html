@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <audio id="bgMusic" preload="auto" loop>
+        <source src="music/lagu.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="startScreen">
+
+        <button id="startBtn" onclick="startExperience()">
+            klik ini
+        </button>
+
+    </div>
+
+    <div id="particles"></div>
+
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="images/foto.png" alt="foto" class="couple">
+
+            <h1>Happy Birthday!</h1>
+
+            <p id="typing"></p>
+
+            <button onclick="openLetter()">
+                open
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="letter" id="letter">
+
+        <div class="letter-box">
+
+            <span class="close" onclick="closeLetter()">✖</span>
+
+            <h2>for my birthday boy</h2>
+
+            <p>
+                happi bday to the guy who's lowkey one of the best things that's ever happened to me.
+                <br><br>
+
+                i could write a long emotional paragraph, but that's not really our vibe.
+                thanks for being my favorite notification, favorite phone call, and favorite person to send random memes
+                to.
+                <br><br>
+
+                i hope this year unlocks new achievements, unexpected blessings, and at least one reason for you to say
+                "damn, life is actually good."
+                <br><br>
+
+                keep chasing your goals. I'll be here, cheering for you and sometimes distracting you.
+                <br><br>
+
+                love u <3 <br><br>
+
+                    once again, happy birthday <3 </p>
+
+                        <div class="letter-photo">
+                            <img src="images/potok.png" alt="foto kita">
+                        </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
